@@ -1,0 +1,372 @@
+[
+  {
+    "id": "3758",
+    "slug": "arroz-com-amendoa-roma-e-prosseco-kg",
+    "name": "Arroz com Amêndoa, Romã e Prosseco Kg",
+    "code": "27217",
+    "price": "R$ 126,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/arroz-com-amendoa-roma-e-prosseco-kg/3758",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/b2fcf8be32ace6baef188f8894e0dade",
+    "local_img": "assets/natal/arroz-com-amendoa-roma-e-prosseco-kg_3758.jpg"
+  },
+  {
+    "id": "3724",
+    "slug": "arroz-com-bacalhau-cebola-crispy-e-lentilha-kg",
+    "name": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
+    "code": "27218",
+    "price": "R$ 152,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/arroz-com-bacalhau-cebola-crispy-e-lentilha-kg/3724",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/21a4fc6856cfe5fe8292b6f6867f2e56",
+    "local_img": "assets/natal/arroz-com-bacalhau-cebola-crispy-e-lentilha-kg_3724.jpg"
+  },
+  {
+    "id": "3725",
+    "slug": "arroz-com-pato-desfiado-amendoas-e-damasco-kg",
+    "name": "Arroz com Pato Desfiado, Amêndoas e Damasco Kg",
+    "code": "27219",
+    "price": "R$ 138,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/arroz-com-pato-desfiado-amendoas-e-damasco-kg/3725",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/ce317bbfbe7a532829c2ea6f6cdbde2f",
+    "local_img": "assets/natal/arroz-com-pato-desfiado-amendoas-e-damasco-kg_3725.jpg"
+  },
+  {
+    "id": "3753",
+    "slug": "banoffee-doce-de-leite-e-banana-flambada-kg",
+    "name": "Banoffee Doce de Leite e Banana Flambada Kg",
+    "code": "27247",
+    "price": "R$ 136,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/banoffee-doce-de-leite-e-banana-flambada-kg/3753",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/b02479ef3dbe6b8e2ac01c07ea9f7f7d",
+    "local_img": "assets/natal/banoffee-doce-de-leite-e-banana-flambada-kg_3753.jpg"
+  },
+  {
+    "id": "3854",
+    "slug": "burrata-ao-molho-pesto-com-tomate-cereja-unid",
+    "name": "Burrata ao Molho Pesto com Tomate Cereja Unid",
+    "code": "190",
+    "price": "R$ 68,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/burrata-ao-molho-pesto-com-tomate-cereja-unid/3854",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/3085628acdefd1ed7f56392516f97b88",
+    "local_img": "assets/natal/burrata-ao-molho-pesto-com-tomate-cereja-unid_3854.jpg"
+  },
+  {
+    "id": "3715",
+    "slug": "carpaccio-com-molho-de-alcaparras-e-parmesao-unid",
+    "name": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
+    "code": "27209",
+    "price": "R$ 46,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/carpaccio-com-molho-de-alcaparras-e-parmesao-unid/3715",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/bdccae53ebc5f19a56fceb6921c7cb33",
+    "local_img": "assets/natal/carpaccio-com-molho-de-alcaparras-e-parmesao-unid_3715.jpg"
+  },
+  {
+    "id": "72",
+    "slug": "cheese-cake-de-frutas-vermelhas-kg",
+    "name": "Cheese Cake de Frutas Vermelhas Kg",
+    "code": "20359",
+    "price": "R$ 136,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/cheese-cake-de-frutas-vermelhas-kg/72",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/f014f992b3caf737f117cb467ac3f8b9",
+    "local_img": "assets/natal/cheese-cake-de-frutas-vermelhas-kg_72.jpg"
+  },
+  {
+    "id": "3731",
+    "slug": "conchiglione-de-figo-com-queijo-gouda-kg",
+    "name": "Conchiglione de Figo com Queijo Gouda Kg",
+    "code": "27225",
+    "price": "R$ 124,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/conchiglione-de-figo-com-queijo-gouda-kg/3731",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/b5479f1aee94367df15c58d3a64879bf",
+    "local_img": "assets/natal/conchiglione-de-figo-com-queijo-gouda-kg_3731.jpg"
+  },
+  {
+    "id": "3743",
+    "slug": "congrio-grelhado-com-mel-e-amendoas-kg",
+    "name": "Congrio Grelhado com Mel e Amêndoas Kg",
+    "code": "27237",
+    "price": "R$ 224,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/congrio-grelhado-com-mel-e-amendoas-kg/3743",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/acf4a4a79ffecdbb4383e3284a027ab8",
+    "local_img": "assets/natal/congrio-grelhado-com-mel-e-amendoas-kg_3743.jpg"
+  },
+  {
+    "id": "3726",
+    "slug": "farofa-natalina-kg",
+    "name": "Farofa Natalina Kg",
+    "code": "27220",
+    "price": "R$ 88,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/farofa-natalina-kg/3726",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/d180274045651a2e6bbedb295728271a",
+    "local_img": "assets/natal/farofa-natalina-kg_3726.jpg"
+  },
+  {
+    "id": "3727",
+    "slug": "farofa-de-banana-da-terra-kg",
+    "name": "Farofa de Banana da Terra Kg",
+    "code": "27221",
+    "price": "R$ 88,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/farofa-de-banana-da-terra-kg/3727",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/28615a68bc058bfdec87ba4eb101c49a",
+    "local_img": "assets/natal/farofa-de-banana-da-terra-kg_3727.jpg"
+  },
+  {
+    "id": "3943",
+    "slug": "folheado-de-brie-com-castanhas-e-mel-kg",
+    "name": "Folheado de Brie com Castanhas e Mel Kg",
+    "code": "27207",
+    "price": "R$ 188,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/folheado-de-brie-com-castanhas-e-mel-kg/3943",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/bacf4da82dcc463361685b4728c580dc",
+    "local_img": "assets/natal/folheado-de-brie-com-castanhas-e-mel-kg_3943.jpg"
+  },
+  {
+    "id": "3733",
+    "slug": "lasanha-quatro-queijos-kg",
+    "name": "Lasanha Quatro Queijos Kg",
+    "code": "27227",
+    "price": "R$ 96,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/lasanha-quatro-queijos-kg/3733",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/1ce194a5853943b7bf8478b47169a956",
+    "local_img": "assets/natal/lasanha-quatro-queijos-kg_3733.jpg"
+  },
+  {
+    "id": "3746",
+    "slug": "lombo-recheado-kg",
+    "name": "Lombo Recheado Kg",
+    "code": "27240",
+    "price": "R$ 148,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/lombo-recheado-kg/3746",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/283552c20d3c8547b9ced308715a70b6",
+    "local_img": "assets/natal/lombo-recheado-kg_3746.jpg"
+  },
+  {
+    "id": "3748",
+    "slug": "medalhao-de-file-mignon-ao-molho-gorgonzola-kg",
+    "name": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+    "code": "27242",
+    "price": "R$ 212,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/medalhao-de-file-mignon-ao-molho-gorgonzola-kg/3748",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/f08fe06155a166da1525372bbc35cbcd",
+    "local_img": "assets/natal/medalhao-de-file-mignon-ao-molho-gorgonzola-kg_3748.jpg"
+  },
+  {
+    "id": "3749",
+    "slug": "medalhao-de-file-mignon-ao-molho-vinho-kg",
+    "name": "Medalhão de Filé Mignon ao Molho Vinho Kg",
+    "code": "27243",
+    "price": "R$ 212,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/medalhao-de-file-mignon-ao-molho-vinho-kg/3749",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/1892ea2f4153c11688aa508c9e1f38df",
+    "local_img": "assets/natal/medalhao-de-file-mignon-ao-molho-vinho-kg_3749.jpg"
+  },
+  {
+    "id": "3742",
+    "slug": "paleta-de-cordeiro-ao-molho-de-hortela-kg",
+    "name": "Paleta de Cordeiro ao Molho de Hortelã Kg",
+    "code": "27236",
+    "price": "R$ 176,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/paleta-de-cordeiro-ao-molho-de-hortela-kg/3742",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/a56ca82ebd5ae62979830433b32886ca",
+    "local_img": "assets/natal/paleta-de-cordeiro-ao-molho-de-hortela-kg_3742.jpg"
+  },
+  {
+    "id": "3851",
+    "slug": "pastel-de-belem",
+    "name": "Pastel de Belém",
+    "code": "122",
+    "price": "R$ 10,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/pastel-de-belem/3851",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/2910ea0db884cbbadb474f08f30f0ae2",
+    "local_img": "assets/natal/pastel-de-belem_3851.jpg"
+  },
+  {
+    "id": "3745",
+    "slug": "pernil-kg",
+    "name": "Pernil Kg",
+    "code": "27239",
+    "price": "R$ 142,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/pernil-kg/3745",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/b26e5e36f65728b1e64d3cbef8eadc6c",
+    "local_img": "assets/natal/pernil-kg_3745.jpg"
+  },
+  {
+    "id": "3739",
+    "slug": "peru-natalino-recheado-com-farofa-kg",
+    "name": "Peru Natalino Recheado com Farofa Kg",
+    "code": "27233",
+    "price": "R$ 112,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/peru-natalino-recheado-com-farofa-kg/3739",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/ab2180e06b8c09d65c497c0b5d7463b3",
+    "local_img": "assets/natal/peru-natalino-recheado-com-farofa-kg_3739.jpg"
+  },
+  {
+    "id": "4077",
+    "slug": "petit-gateau-de-chocolate-100g",
+    "name": "Petit Gateau de Chocolate 100g",
+    "code": "22196",
+    "price": "R$ 10,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/petit-gateau-de-chocolate-100g/4077",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/e13066e3807e2690edfcc028374dabfa",
+    "local_img": "assets/natal/petit-gateau-de-chocolate-100g_4077.jpg"
+  },
+  {
+    "id": "3942",
+    "slug": "queijo-brie-com-castanhas-e-mel-kg",
+    "name": "Queijo Brie com Castanhas e Mel Kg",
+    "code": "21467",
+    "price": "R$ 172,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/queijo-brie-com-castanhas-e-mel-kg/3942",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/990f48c0776dcf512849b03bf098d729",
+    "local_img": "assets/natal/queijo-brie-com-castanhas-e-mel-kg_3942.jpg"
+  },
+  {
+    "id": "3732",
+    "slug": "rondelli-de-ricota-defumada-com-nozes-kg",
+    "name": "Rondelli de Ricota Defumada com Nozes Kg",
+    "code": "27226",
+    "price": "R$ 102,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/rondelli-de-ricota-defumada-com-nozes-kg/3732",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/cf46a48e618d5f2bfcd00107ac46304c",
+    "local_img": "assets/natal/rondelli-de-ricota-defumada-com-nozes-kg_3732.jpg"
+  },
+  {
+    "id": "3719",
+    "slug": "salada-caesar-unid",
+    "name": "Salada Caesar Unid",
+    "code": "27213",
+    "price": "R$ 92,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/salada-caesar-unid/3719",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/a6414795be198c0a5e9610987a193a75",
+    "local_img": "assets/natal/salada-caesar-unid_3719.jpg"
+  },
+  {
+    "id": "3720",
+    "slug": "salada-natalina-unid",
+    "name": "Salada Natalina Unid",
+    "code": "27214",
+    "price": "R$ 92,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/salada-natalina-unid/3720",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/5cd80435de12fb697093ff9c0647003e",
+    "local_img": "assets/natal/salada-natalina-unid_3720.jpg"
+  },
+  {
+    "id": "3721",
+    "slug": "salpicao-de-frango-defumado-kg",
+    "name": "Salpicão de Frango Defumado Kg",
+    "code": "27215",
+    "price": "R$ 142,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/salpicao-de-frango-defumado-kg/3721",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/6866b220c64f73aaea8bdc58a5e3e28a",
+    "local_img": "assets/natal/salpicao-de-frango-defumado-kg_3721.jpg"
+  },
+  {
+    "id": "3741",
+    "slug": "tender-glaceado-ao-molho-de-laranja-e-mel-kg",
+    "name": "Tender Glaceado ao Molho de Laranja e Mel Kg",
+    "code": "27235",
+    "price": "R$ 132,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/tender-glaceado-ao-molho-de-laranja-e-mel-kg/3741",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/72bedc4957bb09d8602e14c796eaad90",
+    "local_img": "assets/natal/tender-glaceado-ao-molho-de-laranja-e-mel-kg_3741.jpg"
+  },
+  {
+    "id": "3750",
+    "slug": "tiramisu-kg",
+    "name": "Tiramisù Kg",
+    "code": "27244",
+    "price": "R$ 144,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/tiramisu-kg/3750",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/3bb6a6852269eea0754a2e8a7889c025",
+    "local_img": "assets/natal/tiramisu-kg_3750.jpg"
+  },
+  {
+    "id": "3751",
+    "slug": "torta-basca-kg",
+    "name": "Torta Basca Kg",
+    "code": "27245",
+    "price": "R$ 144,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/torta-basca-kg/3751",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/c407c698ae1a0c5d79feb6ec22b30a96",
+    "local_img": "assets/natal/torta-basca-kg_3751.jpg"
+  },
+  {
+    "id": "3737",
+    "slug": "torta-de-bacalhau-kg",
+    "name": "Torta de Bacalhau Kg",
+    "code": "27231",
+    "price": "R$ 178,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/torta-de-bacalhau-kg/3737",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/dd190f66a4fc562de9e01ecc6d469c35",
+    "local_img": "assets/natal/torta-de-bacalhau-kg_3737.jpg"
+  },
+  {
+    "id": "3736",
+    "slug": "torta-de-camarao-kg",
+    "name": "Torta de Camarão Kg",
+    "code": "27230",
+    "price": "R$ 132,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/torta-de-camarao-kg/3736",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/ef8b9af9256ac8205a16ac11d9a2cb06",
+    "local_img": "assets/natal/torta-de-camarao-kg_3736.jpg"
+  },
+  {
+    "id": "703",
+    "slug": "torta-de-frango-kg",
+    "name": "Torta de Frango Kg",
+    "code": "20479",
+    "price": "R$ 86,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/torta-de-frango-kg/703",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/50e0bacb34631c5ab6f040f542df3091",
+    "local_img": "assets/natal/torta-de-frango-kg_703.jpg"
+  },
+  {
+    "id": "2670",
+    "slug": "torta-de-pamito-kg",
+    "name": "Torta de Pamito Kg",
+    "code": "20190",
+    "price": "R$ 86,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/torta-de-pamito-kg/2670",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/beacd6b9dad49e08e09560553dca60f2",
+    "local_img": "assets/natal/torta-de-pamito-kg_2670.jpg"
+  },
+  {
+    "id": "3730",
+    "slug": "tortelli-de-cabotia-com-nozes-kg",
+    "name": "Tortelli de Cabotiã com Nozes Kg",
+    "code": "27224",
+    "price": "R$ 124,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/tortelli-de-cabotia-com-nozes-kg/3730",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/a8845fa4cbffec4c179c9e15ba272c27",
+    "local_img": "assets/natal/tortelli-de-cabotia-com-nozes-kg_3730.jpg"
+  },
+  {
+    "id": "3729",
+    "slug": "tortelli-de-damasco-com-queijo-brie-kg",
+    "name": "Tortelli de Damasco com Queijo Brie Kg",
+    "code": "27223",
+    "price": "R$ 124,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/tortelli-de-damasco-com-queijo-brie-kg/3729",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/23b8b21945f05457be41347b4e3ab80f",
+    "local_img": "assets/natal/tortelli-de-damasco-com-queijo-brie-kg_3729.jpg"
+  },
+  {
+    "id": "3773",
+    "slug": "tabua-de-frutas-secas-12kg",
+    "name": "Tábua de Frutas Secas 1,2Kg",
+    "code": "20386",
+    "price": "R$ 240,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/tabua-de-frutas-secas-12kg/3773",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/3ba2b698e63e947ea0d7a9bc61670f3f",
+    "local_img": "assets/natal/tabua-de-frutas-secas-12kg_3773.jpg"
+  },
+  {
+    "id": "3941",
+    "slug": "tabua-de-queijos-e-frios-kg",
+    "name": "Tábua de Queijos e Frios Kg",
+    "code": "20190",
+    "price": "R$ 182,00",
+    "nex_url": "https://meucomercio.com.br/emporiogastronomico/product/tabua-de-queijos-e-frios-kg/3941",
+    "img_url": "https://storage.googleapis.com/nexapp-flutter.appspot.com/production/products/8b31f467e04f52d42eefaa87eace166f",
+    "local_img": "assets/natal/tabua-de-queijos-e-frios-kg_3941.jpg"
+  }
+]

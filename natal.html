@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio de Natal — Empório Gastronômico | Londrina</title>
+  <meta name="description" content="Vitrine completa de Natal do Empório Gastronômico: 37 pratos artesanais com descrições detalhadas, dicas de preparo e link direto para pedido na loja online.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-emporio.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <img src="assets/img/logo-emporio.svg" alt="Brasão Empório Gastronômico" width="56" height="56">
+        <span class="site-logo-text">
+          <span class="site-logo-title">Empório Gastronômico</span>
+          <span class="site-logo-sub">Produzione Propria · Dal 2004</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          Menu
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="natal.html" aria-current="page">Cardápio de Natal</a></li>
+          <li>
+            <a href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">
+              Loja Online
+            </a>
+          </li>
+          <li>
+            <a class="nav-cta-wa" href="https://wa.me/554333386677" target="_blank" rel="noopener noreferrer">
+              WhatsApp Loja
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="natal-hero">
+    <div class="container">
+      <span class="hero-badge">Ceia Artesanal · 37 Pratos Especiais</span>
+      <h1>Cardápio de Natal — Empório Gastronômico</h1>
+      <p>
+        Explore a descrição completa, ingredientes e sugestões de preparo de cada prato. Ao clicar em qualquer item, você será direcionado automaticamente para o produto correspondente na nossa loja online (<strong>Meu Comércio</strong>) para conferir o valor atualizado e finalizar sua encomenda.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="filter-bar" role="region" aria-label="Filtros do cardápio de Natal">
+        <div class="filter-pills" id="category-filters">
+          <button class="filter-pill" type="button" data-cat="Todos" aria-pressed="true">Todos (37)</button>
+          <button class="filter-pill" type="button" data-cat="Entradas" aria-pressed="false">Entradas</button>
+          <button class="filter-pill" type="button" data-cat="Massas Recheadas" aria-pressed="false">Massas Recheadas</button>
+          <button class="filter-pill" type="button" data-cat="Carnes & Peixes" aria-pressed="false">Carnes &amp; Peixes</button>
+          <button class="filter-pill" type="button" data-cat="Acompanhamentos" aria-pressed="false">Acompanhamentos</button>
+          <button class="filter-pill" type="button" data-cat="Tortas" aria-pressed="false">Tortas</button>
+          <button class="filter-pill" type="button" data-cat="Sobremesas" aria-pressed="false">Sobremesas</button>
+        </div>
+
+        <div class="search-box">
+          <label for="search-input" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Buscar prato</label>
+          <input id="search-input" type="search" placeholder="Buscar prato ou ingrediente...">
+        </div>
+      </div>
+
+      <div class="catalog-count" id="catalog-count">Carregando pratos...</div>
+      <div class="product-grid" id="natal-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Empório Gastronômico</h3>
+          <p>Mercado Municipal Shangri-Lá — Lojas 20 e 21</p>
+          <p>R. Visc. de Mauá, 168 · Londrina - PR</p>
+        </div>
+        <div>
+          <h3>Encomendas de Natal</h3>
+          <p><a href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">Loja Online: meucomercio.com.br/emporiogastronomico</a></p>
+          <p><a href="https://wa.me/554333386677" target="_blank" rel="noopener noreferrer">WhatsApp: (43) 3338-6677</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Empório Gastronômico Londrina.</span>
+        <span><a href="index.html">← Voltar para a Capa</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/natal_catalogo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
