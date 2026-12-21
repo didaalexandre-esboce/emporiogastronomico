@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Empório Gastronômico — Tradição com Qualidade | Londrina</title>
-  <meta name="description" content="Empório Gastronômico — Desde 2004 no Mercado Municipal Shangri-Lá em Londrina. Produção própria de massas artesanais, molhos, antipastos, tortas, sobremesas e cardápio especial de Natal.">
+  <title>Emporio Gastronomico | Londrina</title>
+  <meta name="description" content="Empório Gastronômico — Desde 2004 no Mercado Municipal Shangri-Lá em Londrina. Produção própria de massas artesanais, molhos, antipastos, tortas, sobremesas e cardápio especial de Natal e Réveillon.">
   <link rel="icon" type="image/svg+xml" href="assets/img/logo-emporio.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="index.html">
-        <img src="assets/img/logo-emporio.svg" alt="Brasão Empório Gastronômico" width="56" height="56">
-        <span class="site-logo-text">
-          <span class="site-logo-title">Empório Gastronômico</span>
-          <span class="site-logo-sub">Produzione Propria · Dal 2004</span>
-        </span>
+        <img src="assets/img/logo-emporio.svg" alt="Brasão Empório Gastronômico" width="48" height="48">
+        <span class="site-logo-title">Emporio Gastronomico</span>
       </a>
 
       <nav class="site-nav" aria-label="Navegação principal">
@@ -31,10 +31,8 @@
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="index.html" aria-current="page">Início</a></li>
-          <li><a href="natal.html">Cardápio de Natal</a></li>
-          <li><a href="#especialidades">Especialidades</a></li>
-          <li><a href="#historia">Nossa História</a></li>
+          <li><a href="natal.html">Cardápio</a></li>
+          <li><a href="#historia">História</a></li>
           <li>
             <a href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">
               Loja Online
@@ -42,7 +40,7 @@
           </li>
           <li>
             <a class="nav-cta-wa" href="https://wa.me/554333386677" target="_blank" rel="noopener noreferrer">
-              WhatsApp Loja
+              WhatsApp
             </a>
           </li>
         </ul>
@@ -55,42 +53,62 @@
       <div class="container">
         <div class="hero-grid">
           <div class="hero-copy">
-            <span class="hero-badge">Desde 2004 no Mercado Shangri-Lá</span>
-            <h1>EMPÓRIO GASTRONÔMICO<br><span class="hero-subtitle-line">Tradição com Qualidade</span></h1>
-            <p>
-              Especializado em gastronomia italiana artesanal em Londrina, com produção própria de massas frescas, molhos, antipastos, tortas e pratos especiais para a sua mesa.
-            </p>
+            <h1>EMPORIO<br>GASTRONOMICO</h1>
+
             <div class="hero-actions">
               <a class="btn btn-gold" href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">
-                Comprar na Loja Online
+                Loja Online
               </a>
               <a class="btn btn-whatsapp" href="https://wa.me/554333386677" target="_blank" rel="noopener noreferrer">
-                Fale no WhatsApp
+                Whats
               </a>
               <a class="btn btn-outline-light" href="natal.html">
-                Ver Cardápio de Natal
+                Cardápio de Natal
               </a>
             </div>
           </div>
 
           <div class="hero-media">
-            <img src="assets/img/hero-massas.jpg" alt="Capeletti artesanal preparado na cozinha do Empório Gastronômico" fetchpriority="high" width="1200" height="900">
+            <div class="hero-carousel" id="hero-carousel" aria-roledescription="carrossel" aria-label="Destaques do Empório Gastronômico">
+              <div class="carousel-track">
+                <div class="carousel-slide is-active" aria-hidden="false">
+                  <img src="assets/natal/tortelli-de-damasco-com-queijo-brie-kg_3729.jpg" alt="Tortelli de damasco com queijo brie artesanal" fetchpriority="high" width="1000" height="1000">
+                </div>
+                <div class="carousel-slide" aria-hidden="true">
+                  <img src="assets/natal/banoffee-doce-de-leite-e-banana-flambada-kg_3753.jpg" alt="Banoffee de doce de leite e banana flambada" width="1000" height="1000">
+                </div>
+                <div class="carousel-slide" aria-hidden="true">
+                  <img src="assets/natal/tender-glaceado-ao-molho-de-laranja-e-mel-kg_3741.jpg" alt="Tender glaceado ao molho de laranja e mel" width="1000" height="1000">
+                </div>
+                <div class="carousel-slide carousel-slide-logo" aria-hidden="true">
+                  <img src="assets/img/logo-emporio.svg" alt="Logomarca oficial Empório Gastronômico sobre fundo verde" width="800" height="400">
+                </div>
+              </div>
+
+              <button class="carousel-arrow carousel-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+              <button class="carousel-arrow carousel-next" type="button" aria-label="Próxima foto">&#8250;</button>
+
+              <div class="carousel-dots" role="tablist" aria-label="Selecionar foto">
+                <button class="carousel-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Foto 1: Tortelli"></button>
+                <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Foto 2: Banoffee"></button>
+                <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Foto 3: Tender Glaceado"></button>
+                <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Foto 4: Logo Empório Gastronômico"></button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="natal-banner" aria-label="Destaque Natal">
+    <section class="natal-banner" aria-label="Destaque Natal e Réveillon">
       <div class="container">
-        <div class="natal-banner-box">
-          <div>
-            <h2>Cardápio Especial de Natal — Vitrine Completa</h2>
-            <p>
-              Conheça todos os 37 pratos de fim de ano com descrições detalhadas, ingredientes e dicas de preparo. Clique em qualquer prato para finalizar seu pedido direto na nossa loja online.
-            </p>
+        <a class="natal-banner-box" href="natal.html">
+          <div class="natal-banner-copy">
+            <h2>Cardápio Especial de Natal e Réveillon</h2>
+            <p>Informações e pedidos — clique aqui.</p>
           </div>
-          <a class="btn btn-gold" href="natal.html">Explorar Pratos de Natal →</a>
-        </div>
+          <span class="btn btn-gold natal-banner-btn">Pratos de Natal</span>
+        </a>
       </div>
     </section>
 
@@ -102,7 +120,7 @@
             <p>Produção diária com ingredientes selecionados, receitas de família e o cuidado que acompanha Londrina há mais de 20 anos.</p>
           </div>
           <a class="btn btn-dark" href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">
-            Ver Catálogo Completo
+            Catálogo Completo
           </a>
         </header>
 
@@ -114,7 +132,7 @@
               <h3>Massas Artesanais</h3>
               <p>Fettuccine, capeletti, tortelli de damasco com brie, conchiglione de figo com gouda e lasanhas preparadas diariamente.</p>
               <footer>
-                <a class="btn btn-dark" href="natal.html?categoria=Massas+Recheadas">Ver Massas</a>
+                <a class="btn btn-dark" href="natal.html?categoria=Massas+Recheadas">Massas</a>
               </footer>
             </div>
           </article>
@@ -126,7 +144,7 @@
               <h3>Antipastos</h3>
               <p>Carpaccio clássico, burrata ao pesto com tomates confitados, folheado de brie com castanhas e tábuas de queijos e frios.</p>
               <footer>
-                <a class="btn btn-dark" href="natal.html?categoria=Entradas">Ver Antipastos</a>
+                <a class="btn btn-dark" href="natal.html?categoria=Entradas">Antipastos</a>
               </footer>
             </div>
           </article>
@@ -138,7 +156,7 @@
               <h3>Molhos &amp; Pães</h3>
               <p>Molho pomodoro artesanal no vidro, antepastos grelhados, carta di musica crocante e pães especiais para harmonizar.</p>
               <footer>
-                <a class="btn btn-dark" href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">Pedir na Loja</a>
+                <a class="btn btn-dark" href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">Loja Online</a>
               </footer>
             </div>
           </article>
@@ -150,7 +168,7 @@
               <h3>Doces e Sobremesas</h3>
               <p>Tiramisù italiano, torta basca caramelizada, banoffee com banana flambada, cheesecake de frutas vermelhas e pastel de Belém.</p>
               <footer>
-                <a class="btn btn-dark" href="natal.html?categoria=Sobremesas">Ver Sobremesas</a>
+                <a class="btn btn-dark" href="natal.html?categoria=Sobremesas">Sobremesas</a>
               </footer>
             </div>
           </article>
@@ -161,7 +179,6 @@
     <section id="historia" class="section">
       <div class="container">
         <div class="story-strip">
-          <img class="story-logo" src="assets/img/logo-emporio.svg" alt="Logomarca oficial Empório Gastronômico" loading="lazy">
           <div class="story-copy">
             <h2>Desde 2004 no Mercado Municipal Shangri-Lá</h2>
             <p>
@@ -169,11 +186,16 @@
             </p>
             <div class="story-meta">
               <span><strong>Endereço:</strong> R. Visc. de Mauá, 168 — Lojas 20 e 21, Jardim Shangri-Lá A, Londrina - PR</span>
-              <span><strong>WhatsApp:</strong> (43) 3338-6677</span>
               <span><strong>Instagram:</strong> @emporio.gastronomico</span>
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="wa-plain-strip" aria-label="Número do WhatsApp">
+      <div class="container">
+        <p class="wa-plain-text">Nosso WhatsApp - 43 3338-6677</p>
       </div>
     </section>
   </main>
@@ -182,20 +204,19 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3>Empório Gastronômico</h3>
+          <h3>Emporio Gastronomico</h3>
           <p>Produzione Propria · Specializzata in Pani e Pasta</p>
           <p>Mercado Municipal Shangri-Lá — Lojas 20 e 21</p>
           <p>R. Visc. de Mauá, 168 · Jardim Shangri-Lá A · Londrina - PR</p>
         </div>
         <div>
           <h3>Atendimento &amp; Pedidos</h3>
-          <p><a href="https://wa.me/554333386677" target="_blank" rel="noopener noreferrer">WhatsApp: (43) 3338-6677</a></p>
+          <p class="footer-wa-plain">Nosso WhatsApp - 43 3338-6677</p>
           <p><a href="mailto:emporiogastronomico01@gmail.com">emporiogastronomico01@gmail.com</a></p>
           <p><a href="https://instagram.com/emporio.gastronomico" target="_blank" rel="noopener noreferrer">Instagram: @emporio.gastronomico</a></p>
         </div>
         <div>
           <h3>Navegação Rápida</h3>
-          <p><a href="index.html">Capa / Início</a></p>
           <p><a href="natal.html">Cardápio de Natal</a></p>
           <p><a href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">Loja Online (Meu Comércio)</a></p>
         </div>
@@ -207,5 +228,7 @@
       </div>
     </div>
   </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
