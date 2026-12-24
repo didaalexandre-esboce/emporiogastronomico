@@ -961,8 +961,33 @@ a {
   text-decoration: underline;
 }
 
+.footer-ouvidoria {
+  margin-block-start: 1.5rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid rgba(246, 239, 164, 0.14);
+  font-size: 0.85rem;
+  color: rgba(255, 252, 213, 0.78);
+}
+
+.footer-ouvidoria p {
+  margin: 0.15rem 0;
+  font-size: 0.85rem;
+}
+
+.footer-ouvidoria-title {
+  color: var(--straw-gold);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.footer-ouvidoria a {
+  color: var(--straw-gold);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .footer-bottom {
-  margin-block-start: 1.75rem;
+  margin-block-start: 1rem;
   padding-block-start: 1rem;
   border-block-start: 1px solid rgba(246, 239, 164, 0.18);
   font-size: 0.82rem;
@@ -971,4 +996,68 @@ a {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.5rem;
+}
+
+/* Faixa temporária de Natal: Fale com o Dida (até 26/12 12:00) */
+.dida-top-banner {
+  background: linear-gradient(90deg, #252620 0%, #3E4137 100%);
+  border-block-end: 2px solid var(--straw-gold);
+  color: var(--cream-wheat);
+  padding-block: 0.8rem;
+}
+
+.dida-top-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+
+.dida-top-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.dida-top-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--straw-gold);
+}
+
+.dida-top-banner-text p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--cream-wheat);
+}
+
+.dida-top-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--straw-gold);
+  color: var(--ink-dark);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.dida-top-btn:hover {
+  background: var(--cream-wheat);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 640px) {
+  .dida-top-btn {
+    width: 100%;
+  }
 }
