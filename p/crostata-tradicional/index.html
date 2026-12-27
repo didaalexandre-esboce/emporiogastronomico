@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=9">
+  <link rel="stylesheet" href="../../styles.css?v=10">
 </head>
 <body>
   <header class="site-header">
@@ -109,25 +109,23 @@
         </div>
       </article>
 
-      <!-- Segurança Alimentar e Ingredientes (Alta Visibilidade) -->
-      <section class="pdp-card pdp-safety-card" aria-labelledby="seguranca-alimentar-titulo">
-        <div class="pdp-safety-header">
-          <span class="pdp-safety-icon" aria-hidden="true">!</span>
-          <h2 id="seguranca-alimentar-titulo">Segurança Alimentar &amp; Ingredientes</h2>
+      <!-- Ingredientes em Destaque + Segurança Alimentar -->
+      <section class="pdp-card pdp-ingredients-card" aria-labelledby="ingredientes-titulo">
+        <span class="pdp-card-eyebrow">Receita Artesanal</span>
+        <h2 id="ingredientes-titulo">Ingredientes</h2>
+
+        <div class="pdp-ingredients-highlight">
+          <p>Farinha de trigo, água, azeite de oliva e sal.</p>
         </div>
 
-        <div class="pdp-allergen-box" role="note" aria-label="Alerta de alergênicos">
+        <div class="pdp-safety-note" role="note" aria-label="Informações de segurança alimentar e alergênicos">
+          <h3>Segurança Alimentar</h3>
           <p class="pdp-allergen-primary">
             ALÉRGICOS: CONTÉM DERIVADOS DE TRIGO. CONTÉM GLÚTEN.
           </p>
           <p class="pdp-allergen-traces">
             <strong>Pode conter traços de:</strong> leite, ovos, soja, castanhas e nozes (preparado em cozinha artesanal que manipula esses ingredientes).
           </p>
-        </div>
-
-        <div class="pdp-ingredients-block">
-          <h3>Ingredientes</h3>
-          <p>Farinha de trigo, água, azeite de oliva e sal.</p>
         </div>
       </section>
 

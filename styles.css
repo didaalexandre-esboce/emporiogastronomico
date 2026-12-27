@@ -1188,79 +1188,59 @@ a {
   line-height: 1.22;
 }
 
-/* Food Safety & Allergens (High Visibility) */
-.pdp-safety-card {
+/* Ingredients (Primary) & Food Safety (Informative) */
+.pdp-ingredients-card {
   background-color: #FFFDF4;
-  border: 1.5px solid rgba(154, 78, 28, 0.34);
-  border-inline-start: 5px solid #9A4E1C;
+  border: 1px solid var(--border-subtle);
+  border-inline-start: 4px solid var(--olive-deep);
 }
 
-.pdp-safety-header {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin-block-end: 0.85rem;
-}
-
-.pdp-safety-header h2 {
-  margin: 0;
-  color: #5C2B0C;
-}
-
-.pdp-safety-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  inline-size: 28px;
-  block-size: 28px;
-  border-radius: 999px;
-  background-color: #9A4E1C;
-  color: #FFFDF4;
-  font-weight: 800;
-  font-size: 0.92rem;
-  flex-shrink: 0;
-}
-
-.pdp-allergen-box {
-  background-color: #FDF2E4;
-  border: 1px solid rgba(154, 78, 28, 0.3);
+.pdp-ingredients-highlight {
+  background-color: rgba(163, 161, 116, 0.16);
+  border: 1px solid rgba(88, 87, 75, 0.22);
   border-radius: var(--radius-md);
-  padding: 0.95rem 1.05rem;
-  margin-block-end: 1rem;
+  padding: 1rem 1.15rem;
+  margin-block-end: 1.1rem;
+}
+
+.pdp-ingredients-highlight p {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--olive-deep);
+  line-height: 1.55;
+}
+
+.pdp-safety-note {
+  padding-block-start: 0.85rem;
+  border-block-start: 1px solid rgba(88, 87, 75, 0.18);
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
+  gap: 0.35rem;
+}
+
+.pdp-safety-note h3 {
+  margin: 0 0 0.1rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--olive-dark);
 }
 
 .pdp-allergen-primary {
   margin: 0;
-  font-size: 0.96rem;
+  font-size: 0.88rem;
   font-weight: 700;
-  color: #5C2B0C;
-  line-height: 1.4;
+  color: var(--ink-dark);
+  line-height: 1.45;
 }
 
 .pdp-allergen-traces {
   margin: 0;
-  font-size: 0.88rem;
-  color: #6B3C1B;
+  font-size: 0.83rem;
+  color: var(--ink-muted);
   line-height: 1.45;
-}
-
-.pdp-ingredients-block h3 {
-  margin: 0 0 0.35rem;
-  font-size: 0.84rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--olive-deep);
-}
-
-.pdp-ingredients-block p {
-  margin: 0;
-  font-size: 0.96rem;
-  color: var(--ink-dark);
-  line-height: 1.55;
 }
 
 /* Two-column layout on desktop for Nutrition + Consumption Tip */
