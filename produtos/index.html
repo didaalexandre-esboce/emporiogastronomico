@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Produtos | Emporio Gastronomico</title>
+  <meta name="description" content="Catálogo completo e pesquisável do Empório Gastronômico Londrina. Consulte ingredientes, alergênicos, tabela nutricional e dicas de consumo de toda a nossa produção artesanal.">
+  <link rel="canonical" href="https://www.emporiogastronomico.com.br/produtos/">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-emporio.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=11">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../index.html">
+        <span class="site-logo-title">Emporio Gastronomico</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          Menu
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="./" aria-current="page">Catálogo</a></li>
+          <li><a href="../natal.html">Réveillon</a></li>
+          <li><a href="../index.html#historia">História</a></li>
+          <li>
+            <a href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">
+              Loja Online
+            </a>
+          </li>
+          <li>
+            <a class="nav-cta-wa" href="https://wa.me/554333386677" target="_blank" rel="noopener noreferrer">
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="natal-hero">
+      <div class="container">
+        <span class="hero-badge">Produção Própria · Londrina</span>
+        <h1>Catálogo de Produtos</h1>
+        <p>
+          Pesquise por nome, categoria ou ingrediente para conferir a ficha completa de cada produto — ingredientes, segurança alimentar, tabela nutricional e dicas de consumo. Para comprar online, você também pode ir direto à nossa Loja Online.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div id="catalog-filters" class="filter-pills" role="group" aria-label="Filtrar por categoria">
+            <button class="filter-pill" type="button" data-cat="Todos" aria-pressed="true">Todos</button>
+          </div>
+
+          <div class="catalog-toolbar-right">
+            <div class="search-box">
+              <label class="sr-only" for="catalog-search">Buscar produto ou ingrediente</label>
+              <input
+                id="catalog-search"
+                type="search"
+                placeholder="Buscar produto, ingrediente ou código..."
+                autocomplete="off"
+              >
+            </div>
+            <a class="btn btn-dark" href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">
+              Loja Online
+            </a>
+          </div>
+        </div>
+
+        <p id="catalog-count" class="catalog-count" aria-live="polite">Carregando catálogo...</p>
+        <div id="catalog-grid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Emporio Gastronomico</h3>
+          <p>Produzione Propria · Specializzata in Pani e Pasta</p>
+          <p>Mercado Municipal Shangri-Lá — Lojas 20 e 21</p>
+          <p>R. Visc. de Mauá, 168 · Jardim Shangri-Lá A · Londrina - PR</p>
+        </div>
+        <div>
+          <h3>Atendimento &amp; Pedidos</h3>
+          <p class="footer-wa-plain">Nosso WhatsApp - 43 3338-6677</p>
+          <p><a href="mailto:emporiogastronomico01@gmail.com">emporiogastronomico01@gmail.com</a></p>
+          <p><a href="https://instagram.com/emporio.gastronomico" target="_blank" rel="noopener noreferrer">Instagram: @emporio.gastronomico</a></p>
+        </div>
+        <div>
+          <h3>Navegação Rápida</h3>
+          <p><a href="../index.html">Página Inicial</a></p>
+          <p><a href="../natal.html">Cardápio de Réveillon</a></p>
+          <p><a href="https://meucomercio.com.br/emporiogastronomico" target="_blank" rel="noopener noreferrer">Loja Online (Meu Comércio)</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Empório Gastronômico Londrina — Todos os direitos reservados.</span>
+        <span>Tradição artesanal desde 2004.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (async function () {
+      const grid = document.getElementById("catalog-grid");
+      const countEl = document.getElementById("catalog-count");
+      const filterWrap = document.getElementById("catalog-filters");
+      const searchInput = document.getElementById("catalog-search");
+
+      let items = [];
+      try {
+        const res = await fetch("../data/produtos.json?v=1");
+        items = await res.json();
+      } catch (err) {
+        countEl.textContent = "Não foi possível carregar o catálogo agora. Tente novamente em instantes.";
+        return;
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      let activeCat = params.get("categoria") || "Todos";
+      let query = params.get("q") || "";
+      if (query) searchInput.value = query;
+
+      // Build category pills sorted by count
+      const catCounts = new Map();
+      items.forEach((p) => {
+        catCounts.set(p.categoria, (catCounts.get(p.categoria) || 0) + 1);
+      });
+      const categories = Array.from(catCounts.entries())
+        .sort((a, b) => b[1] - a[1])
+        .map((e) => e[0]);
+
+      const pillFrag = document.createDocumentFragment();
+      categories.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.className = "filter-pill";
+        btn.type = "button";
+        btn.setAttribute("data-cat", cat);
+        btn.setAttribute("aria-pressed", cat === activeCat ? "true" : "false");
+        btn.textContent = `${cat} (${catCounts.get(cat)})`;
+        pillFrag.appendChild(btn);
+      });
+      filterWrap.appendChild(pillFrag);
+
+      function syncButtons() {
+        filterWrap.querySelectorAll(".filter-pill").forEach((btn) => {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-cat") === activeCat ? "true" : "false");
+        });
+      }
+
+      function normalize(str) {
+        return (str || "")
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+      }
+
+      function render() {
+        const q = normalize(query.trim());
+        const filtered = items.filter((p) => {
+          const matchCat = activeCat === "Todos" || p.categoria === activeCat;
+          if (!matchCat) return false;
+          if (!q) return true;
+          const hay = normalize(
+            `${p.nome} ${p.categoria} ${p.codigo} ${p.descricao_curta} ${p.ingredientes} ${p.alergicos}`
+          );
+          return hay.includes(q);
+        });
+
+        countEl.textContent =
+          filtered.length === items.length
+            ? `Exibindo todos os ${filtered.length} produtos do Empório Gastronômico`
+            : `Exibindo ${filtered.length} de ${items.length} produtos`;
+
+        grid.innerHTML = "";
+        if (filtered.length === 0) {
+          const empty = document.createElement("p");
+          empty.className = "catalog-empty";
+          empty.textContent = "Nenhum produto encontrado para essa busca.";
+          grid.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        filtered.forEach((p) => {
+          const link = document.createElement("a");
+          link.className = "product-link-wrap";
+          link.href = `../p/${p.slug}/`;
+
+          const article = document.createElement("article");
+          article.className = "product-card";
+
+          if (p.tem_foto_real && p.imagem_site) {
+            const img = document.createElement("img");
+            img.src = `../${p.imagem_site}`;
+            img.alt = p.nome;
+            img.loading = "lazy";
+            img.width = 600;
+            img.height = 450;
+            article.appendChild(img);
+          } else {
+            const ph = document.createElement("div");
+            ph.className = "catalog-card-media-placeholder";
+            const logo = document.createElement("img");
+            logo.src = "../assets/img/logo-emporio.svg";
+            logo.alt = `Empório Gastronômico — ${p.nome}`;
+            logo.loading = "lazy";
+            logo.width = 240;
+            logo.height = 120;
+            ph.appendChild(logo);
+            article.appendChild(ph);
+          }
+
+          const header = document.createElement("header");
+          const metaRow = document.createElement("div");
+          metaRow.className = "product-meta-row";
+          const catSpan = document.createElement("span");
+          catSpan.textContent = p.categoria;
+          const codeSpan = document.createElement("span");
+          codeSpan.textContent = p.codigo ? `Cód. ${p.codigo}` : "Produção Própria";
+          metaRow.append(catSpan, codeSpan);
+
+          const h3 = document.createElement("h3");
+          h3.textContent = p.nome;
+          header.append(metaRow, h3);
+
+          const details = document.createElement("div");
+          details.className = "product-details";
+
+          const desc = document.createElement("p");
+          desc.className = "product-desc";
+          desc.textContent = p.descricao_curta;
+          details.appendChild(desc);
+
+          if (p.ingredientes) {
+            const ing = document.createElement("p");
+            ing.className = "catalog-card-allergen";
+            const shortIng = p.ingredientes.length > 90 ? p.ingredientes.slice(0, 87).trim() + "..." : p.ingredientes;
+            ing.textContent = `Ingredientes: ${shortIng}`;
+            details.appendChild(ing);
+          }
+
+          const footer = document.createElement("footer");
+          const left = document.createElement("span");
+          left.className = "product-price";
+          left.textContent = p.marca || "Produção Própria";
+          const cta = document.createElement("span");
+          cta.className = "product-cta";
+          cta.textContent = "Ver ficha completa →";
+          footer.append(left, cta);
+
+          article.append(header, details, footer);
+          link.appendChild(article);
+          frag.appendChild(link);
+        });
+
+        grid.appendChild(frag);
+      }
+
+      filterWrap.addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-pill");
+        if (!btn) return;
+        activeCat = btn.getAttribute("data-cat") || "Todos";
+        syncButtons();
+        render();
+      });
+
+      searchInput.addEventListener("input", (e) => {
+        query = e.target.value || "";
+        render();
+      });
+
+      syncButtons();
+      render();
+    })();
+  </script>
+</body>
+</html>
