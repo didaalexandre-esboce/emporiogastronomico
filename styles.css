@@ -997,3 +997,563 @@ a {
   justify-content: space-between;
   gap: 0.5rem;
 }
+
+/* ==========================================================================
+   Product Detail Page (NFC & Catálogo — /p/<slug>/)
+   ========================================================================== */
+.product-page-main {
+  padding-block: 1rem 2.75rem;
+}
+
+.product-page-container {
+  inline-size: min(920px, calc(100% - 1.5rem));
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.product-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: var(--olive-deep);
+  font-weight: 500;
+  padding-inline: 0.15rem;
+}
+
+.product-breadcrumb a {
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.product-breadcrumb a:hover {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.product-breadcrumb-sep {
+  opacity: 0.55;
+}
+
+/* Product Hero Card */
+.pdp-hero {
+  background-color: var(--paper-warm);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .pdp-hero {
+    grid-template-columns: minmax(280px, 46%) 1fr;
+  }
+}
+
+.pdp-media {
+  position: relative;
+  background-color: var(--olive-deep);
+  aspect-ratio: 1 / 1;
+}
+
+@media (min-width: 720px) {
+  .pdp-media {
+    aspect-ratio: auto;
+    min-block-size: 380px;
+  }
+}
+
+.pdp-media img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.pdp-summary {
+  padding: clamp(1.25rem, 3.2vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.pdp-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pdp-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: var(--olive-deep);
+  color: var(--straw-gold);
+}
+
+.pdp-badge-subtle {
+  background-color: rgba(88, 87, 75, 0.12);
+  color: var(--olive-deep);
+  font-weight: 600;
+}
+
+.pdp-title {
+  margin: 0;
+  font-family: var(--font-avenir);
+  font-weight: 800;
+  font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.45rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--olive-deep);
+}
+
+.pdp-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--ink-dark);
+}
+
+.pdp-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-block-start: 0.35rem;
+}
+
+.pdp-quick-actions .btn {
+  flex: 1 1 175px;
+  min-block-size: 44px;
+  font-size: 0.88rem;
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  color: var(--olive-deep);
+  border-color: rgba(62, 65, 55, 0.42);
+}
+
+.btn-outline-dark:hover {
+  background-color: rgba(62, 65, 55, 0.08);
+  border-color: var(--olive-deep);
+}
+
+.btn-wa-subtle {
+  background-color: var(--olive-deep);
+  color: var(--straw-gold);
+  border-color: var(--olive-deep);
+}
+
+.btn-wa-subtle:hover {
+  background-color: var(--olive-dark);
+  border-color: var(--olive-dark);
+}
+
+/* Editorial Cards */
+.pdp-card {
+  background-color: var(--paper-warm);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.2rem, 3vw, 1.85rem);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.pdp-card-eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--olive-dark);
+  margin-block-end: 0.25rem;
+}
+
+.pdp-card h2 {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-avenir);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 1.08rem + 0.7vw, 1.58rem);
+  color: var(--olive-deep);
+  line-height: 1.22;
+}
+
+/* Food Safety & Allergens (High Visibility) */
+.pdp-safety-card {
+  background-color: #FFFDF4;
+  border: 1.5px solid rgba(154, 78, 28, 0.34);
+  border-inline-start: 5px solid #9A4E1C;
+}
+
+.pdp-safety-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-block-end: 0.85rem;
+}
+
+.pdp-safety-header h2 {
+  margin: 0;
+  color: #5C2B0C;
+}
+
+.pdp-safety-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 999px;
+  background-color: #9A4E1C;
+  color: #FFFDF4;
+  font-weight: 800;
+  font-size: 0.92rem;
+  flex-shrink: 0;
+}
+
+.pdp-allergen-box {
+  background-color: #FDF2E4;
+  border: 1px solid rgba(154, 78, 28, 0.3);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.05rem;
+  margin-block-end: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.pdp-allergen-primary {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #5C2B0C;
+  line-height: 1.4;
+}
+
+.pdp-allergen-traces {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #6B3C1B;
+  line-height: 1.45;
+}
+
+.pdp-ingredients-block h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--olive-deep);
+}
+
+.pdp-ingredients-block p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--ink-dark);
+  line-height: 1.55;
+}
+
+/* Two-column layout on desktop for Nutrition + Consumption Tip */
+.pdp-two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 760px) {
+  .pdp-two-col {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: start;
+  }
+}
+
+/* Responsive Nutrition Table (Modern Web Guidance) */
+.table-wrapper {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background-color: #fff;
+}
+
+.table-wrapper:focus-visible {
+  outline: 2px solid var(--olive-deep);
+  outline-offset: 2px;
+}
+
+.nutrition-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.93rem;
+}
+
+.nutrition-table caption {
+  text-align: start;
+  padding: 0.7rem 0.95rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  background-color: rgba(163, 161, 116, 0.14);
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.nutrition-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background-color: var(--olive-deep);
+  color: var(--straw-gold);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.65rem 0.95rem;
+  text-align: start;
+}
+
+.nutrition-table thead th:last-child,
+.nutrition-table tbody td:last-child {
+  text-align: end;
+}
+
+.nutrition-table tbody th,
+.nutrition-table tbody td {
+  padding: 0.72rem 0.95rem;
+  border-block-end: 1px solid rgba(88, 87, 75, 0.14);
+  color: var(--ink-dark);
+}
+
+.nutrition-table tbody th {
+  text-align: start;
+  font-weight: 600;
+  background-color: #fff;
+}
+
+.nutrition-table tbody td {
+  font-weight: 700;
+  color: var(--olive-deep);
+  font-variant-numeric: tabular-nums;
+}
+
+.nutrition-table tbody tr:nth-child(even) th,
+.nutrition-table tbody tr:nth-child(even) td {
+  background-color: rgba(248, 246, 234, 0.65);
+}
+
+.nutrition-table tbody tr:last-child th,
+.nutrition-table tbody tr:last-child td {
+  border-block-end: 0;
+}
+
+.pdp-table-note {
+  margin: 0.7rem 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+/* Consumption Tip / Quick Recipe */
+.pdp-tip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.pdp-tip-list li {
+  background-color: rgba(163, 161, 116, 0.14);
+  border-inline-start: 3px solid var(--olive-dark);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 0.75rem 0.95rem;
+  font-size: 0.93rem;
+  color: var(--ink-dark);
+  line-height: 1.5;
+}
+
+.pdp-tip-list strong {
+  color: var(--olive-deep);
+  display: block;
+  margin-block-end: 0.15rem;
+}
+
+/* Special Product Story Section */
+.pdp-story-card {
+  background: linear-gradient(155deg, var(--olive-deep) 0%, #34372E 100%);
+  color: var(--cream-wheat);
+  border: 1px solid rgba(246, 239, 164, 0.25);
+}
+
+.pdp-story-card .pdp-card-eyebrow {
+  color: var(--straw-gold);
+  opacity: 0.88;
+}
+
+.pdp-story-card h2 {
+  color: var(--straw-gold);
+}
+
+.pdp-story-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: rgba(255, 252, 213, 0.92);
+}
+
+.pdp-story-body p {
+  margin: 0;
+}
+
+.pdp-curiosity {
+  margin-block-start: 0.35rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: var(--radius-md);
+  background-color: rgba(246, 239, 164, 0.11);
+  border: 1px solid rgba(246, 239, 164, 0.28);
+  color: var(--cream-wheat);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.pdp-curiosity strong {
+  color: var(--straw-gold);
+}
+
+/* Reserved Gallery Space for Historical Photos */
+.pdp-story-gallery-slot {
+  margin-block-start: 1.25rem;
+  padding: 1.25rem 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1.5px dashed rgba(246, 239, 164, 0.34);
+  background-color: rgba(255, 252, 213, 0.04);
+  text-align: center;
+}
+
+.pdp-story-gallery-title {
+  margin: 0 0 0.3rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--straw-gold);
+}
+
+.pdp-story-gallery-caption {
+  margin: 0;
+  font-size: 0.84rem;
+  color: rgba(255, 252, 213, 0.76);
+  max-inline-size: 48ch;
+  margin-inline: auto;
+}
+
+/* Pairings Section ("Combina muito bem com:") */
+.pdp-pairings-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 640px) {
+  .pdp-pairings-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pdp-pairing-item {
+  background-color: #fff;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  text-decoration: none;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.pdp-pairing-item[href]:hover {
+  transform: translateY(-2px);
+  border-color: var(--olive-deep);
+}
+
+.pdp-pairing-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--olive-dark);
+}
+
+.pdp-pairing-item h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--olive-deep);
+}
+
+.pdp-pairing-item p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  flex: 1;
+}
+
+.pdp-pairing-status {
+  margin-block-start: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--olive-dark);
+  opacity: 0.85;
+}
+
+/* Discreet Bottom Action Bar */
+.pdp-actions-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .pdp-actions-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.pdp-actions-copy h2 {
+  margin: 0 0 0.2rem;
+  font-size: 1.15rem;
+}
+
+.pdp-actions-copy p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.pdp-actions-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.pdp-actions-buttons .btn {
+  flex: 1 1 180px;
+  min-block-size: 44px;
+}
